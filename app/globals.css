@@ -1,26 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --bg: #0a0a0f;
+  --surface: #111118;
+  --border: #1e1e2e;
+  --accent: #7c6af7;
+  --text: #e2e2f0;
+  --muted: #6b6b8a;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
 }
+
+.prose h1 { font-size: 1.4rem; font-weight: 700; margin: 1.5rem 0 0.75rem; color: #fff; }
+.prose h2 { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 0.5rem; color: #c8c8e8; border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
+.prose h3 { font-size: 1rem; font-weight: 600; margin: 1rem 0 0.4rem; color: #a8a8c8; }
+.prose p  { line-height: 1.75; margin: 0.75rem 0; color: #c8c8d8; }
+.prose ul, .prose ol { padding-left: 1.5rem; margin: 0.5rem 0; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li { margin: 0.3rem 0; color: #c8c8d8; line-height: 1.6; }
+.prose strong { color: #e0e0f0; font-weight: 600; }
+.prose em { color: var(--muted); font-style: italic; }
+.prose blockquote { border-left: 3px solid var(--accent); padding-left: 1rem; color: var(--muted); margin: 1rem 0; font-style: italic; }
+.prose table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.85rem; }
+.prose th { background: var(--surface); padding: 0.5rem 0.75rem; text-align: left; color: #a8a8c8; border: 1px solid var(--border); }
+.prose td { padding: 0.5rem 0.75rem; border: 1px solid var(--border); color: #c8c8d8; }
+.prose code { background: var(--surface); padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85em; color: var(--accent); }
+.prose hr { border-color: var(--border); margin: 1.5rem 0; }
